@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981307580321",
+    "project_id": "lingonest-c1dac",
+    "storage_bucket": "lingonest-c1dac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981307580321:android:cb14e07a0fd03f0c1a75e0",
+        "android_client_info": {
+          "package_name": "com.jayen.lingonest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6ADzhxeheoXdq9uEdptraAqmibknQXQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,42 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Dark). -->
+    <style name="Base.Theme.LingoNest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/steel_blue_light</item>
+        <item name="colorOnPrimary">@color/deep_navy</item>
+        <item name="colorPrimaryContainer">@color/deep_navy_accent</item>
+        <item name="colorOnPrimaryContainer">@color/ice_blue</item>
+
+        <item name="colorSecondary">@color/steel_blue</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/deep_navy_accent</item>
+        <item name="colorOnSecondaryContainer">@color/ice_blue</item>
+
+        <item name="colorTertiary">@color/semantic_xp_gold</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/semantic_xp_container</item>
+        <item name="colorOnTertiaryContainer">@color/semantic_xp_gold</item>
+
+        <item name="colorError">@color/semantic_error</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorErrorContainer">@color/semantic_error_container</item>
+        <item name="colorOnErrorContainer">@color/semantic_error</item>
+
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceContainerLowest">@color/background_dark</item>
+        <item name="colorSurfaceContainerLow">@color/surface_dark</item>
+        <item name="colorSurfaceContainer">@color/surface_dark</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_variant_dark</item>
+        <item name="colorSurfaceContainerHighest">@color/outline_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_dark</item>
+        <item name="colorOnSurface">@color/text_primary_dark</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary_dark</item>
+        <item name="colorOutline">@color/outline_dark</item>
+        <item name="colorOutlineVariant">@color/outline_dark</item>
+        <item name="elevationOverlayEnabled">false</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

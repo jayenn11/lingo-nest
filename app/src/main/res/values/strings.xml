@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">LingoNest</string>
+    <string name="nav_learn">Belajar</string>
+    <string name="nav_speaking">Latihan Suara</string>
+    <string name="nav_group">Grup Belajar</string>
+    <string name="nav_profile">Profil</string>
+    <string name="coming_soon_badge">Segera Hadir</string>
+</resources>

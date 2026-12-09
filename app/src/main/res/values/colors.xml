@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palet Resmi LingoNest -->
+    <color name="canvas_background">#F9F7F7</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="ice_blue">#DBE2EF</color>
+    <color name="steel_blue">#3F72AF</color>
+    <color name="steel_blue_light">#6A96CA</color>
+    <color name="deep_navy">#112D4E</color>
+    <color name="deep_navy_accent">#1A3A63</color>
+    <color name="text_primary">#112D4E</color>
+    <color name="text_secondary">#52657D</color>
+    <color name="header_subtitle">#DBE2EF</color>
+
+    <!-- Warna Semantik -->
+    <color name="semantic_success">#1E7E5A</color>
+    <color name="semantic_success_container">#E8F5EF</color>
+    <color name="semantic_xp_gold">#C98A1A</color>
+    <color name="semantic_xp_container">#FDF6E7</color>
+    <color name="star_inactive">#CBD5E1</color>
+    <color name="semantic_error">#C0392B</color>
+    <color name="semantic_error_container">#FDECEC</color>
+
+    <!-- Mode Gelap (Navy Slate) -->
+    <color name="background_dark">#0B1D33</color>
+    <color name="surface_dark">#112D4E</color>
+    <color name="surface_variant_dark">#1A3A63</color>
+    <color name="text_primary_dark">#F9F7F7</color>
+    <color name="text_secondary_dark">#DBE2EF</color>
+    <color name="outline_dark">#2E4E75</color>
+</resources>
